@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LetsShop</title>
+        <link rel="stylesheet" <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <link rel="stylesheet" type="text/css" href="firstpg.css">
+        <script src="script.js"></script>
+    </head>
+
+    <body>
+        <header class="header">
+            <a href="#" class="logo"><i class="fa fa-shopping-basket"></i>Mandai</a>
+            <nav class="nav">
+                <a href="#home"> Home </a>
+                <div class="dropdown">
+                    <a href="#products" class="dropbtn"> Products <i class="fa fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#Available">Vegetables</a>
+                        <a href="#Available2">Fruits</a>
+                    </div>
+                </div>
+                <a href="#About">About  </a>
+                
+                <a href="#Contact"> Contact </a>
+            </nav>
+
+            <form class="sea_form">
+                <input type="search" class="search-btn" name="" placeholder="Search here" />
+                <label for="search-btn" class="fa fa-search"></label>
+            </form>
+
+            <div class="r_icons">
+                <div class="fa fa-bars" id="menu_btn"></div>
+                <div class="far fa-heart" id="wishlist"></div>
+                <div class="fa fa-shopping-cart" id="cart_btn"></div>
+                <div class="fa fa-user" id="user_btn"></div>
+            </div>
+        </header>
+
+      
+
+        <section class="home" id="home">
+                <p class="info">From farm to your kitchen in no time! Enjoy the freshest fruits and vegetables, carefully picked and delivered right to your door. Make healthy living simple, convenient, and just a click away.</p>
+                <h2 style="color: brown;">"Farm to Table, Made Simple!"</h2>
+       
+        </section>
+
+        
+        <section id="feature" class="section-p1">
+            <div class="fe-box">
+                <img src="images/free-shipping.png" alt="">
+                <h6>Free Shipping</h6>
+            </div>
+            <div class="fe-box">
+                <img src="images/available.jpg" alt="">
+                <h6>24/7 support</h6>
+            </div>
+            <div class="fe-box">
+                <img src="images/happy-sell.png" alt="">
+                <h6>Happy Sell</h6>
+            </div>
+            <div class="fe-box">
+                <img src="images/cod.jpg" alt="">
+                <h6>COD Available</h6>
+            </div>
+            
+        </section>
+
+        <div class="available" id="Available">
+            <h1> VEGETABLES </h1>
+            <div class="av_box">
+        
+                <!-- Cabbage --> 
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/cabbage2.jpg" alt="Cabbage" onclick="window.location.href='sproduct.html';">
+                    </div>
+                    <div class="av_info">
+                        <h4>Cabbage</h4>
+                        <p>Fresh green cabbage</p>
+                        <label for="quantity-cabbage">Quantity</label>
+                        <select id="quantity-cabbage" onchange="calculatePrice('cabbage')">
+                            <option value="1">1 pc -(approx.450-500g)</option>
+                        
+                        </select>
+                        <span id="total_price-cabbage">Total Price: ₹21.00</span>
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+        
+                <!-- Carrot -->
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/carrot.jpg" alt="Carrot">
+                    </div>
+                    <div class="av_info">
+                        <h4>Carrot - Red</h4>
+                        <p>Fresh red carrots</p>
+                        <label for="quantity-carrot">Quantity</label>
+                        <select id="quantity-carrot" onchange="calculatePrice('carrot')">
+                            <option value="1">1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-carrot">Total Price: ₹19.70</span>
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+        
+                <!-- Cauliflower -->
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/cauliflower.jpg" alt="Cauliflower">
+                    </div>
+                    <div class="av_info">
+                        <h4>Cauliflower</h4>
+                        <p>Fresh cauliflower</p>
+                        <label for="quantity-cauliflower">Quantity</label>
+                        <select id="quantity-cauliflower" onchange="calculatePrice('cauliflower')">
+                            <option value="1">1 pc-(approx.400-600 g)</option>
+                        
+                        </select>
+                        <span id="total_price-cauliflower">Total Price: ₹36.17</span><br>
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+        
+        
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/garlic.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Garlic</h4>
+                        <p>hello</p>
+                        <label for="quantity-garlic">Quantity</label>
+                        <select id="quantity-garlic" onchange="calculatePrice('garlic')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-garlic">Total Price: ₹380.00/-</span>
+        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/coriander.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Coriander leaves</h4>
+                        <p>hello</p>
+                        <label for="quantity-coriander">Quantity</label>
+                        <select id="quantity-coriander" onchange="calculatePrice('coriander')">
+                            <option value="0.1">100 g</option>
+                            <option value="0.2">200 g</option>
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+    
+                        </select>
+                        <span id="total_price-coriander">Total Price: ₹35.08/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/kakdi.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Cucumber(Loose)</h4>
+                        <p>hello</p>
+                        <label for="quantity-cucumber">Quantity</label>
+                        <select id="quantity-cucumber" onchange="calculatePrice('cucumber')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-cucumber">Total Price: ₹34.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/potato.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Potato</h4>
+                        <p>hello</p>
+                        <label for="quantity-potato">Quantity</label>
+                        <select id="quantity-potato" onchange="calculatePrice('potato')">
+                            <option value="1">1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-potato">Total Price: ₹43.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/tomato.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Tomato - Local</h4>
+                        <p>hello</p>
+                        <label for="quantity-tomato">Quantity</label>
+                        <select id="quantity-tomato" onchange="calculatePrice('tomato')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-tomato">Total Price: ₹19.72/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/shepu.png" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Shepu/</h4>
+                        <p>hello</p>
+                        <label for="quantity-shepu">Quantity</label>
+                        <select id="quantity-shepu" onchange="calculatePrice('shepu')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-shepu">Total Price: ₹20.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/methi.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Methi/</h4>
+                        <p>hello</p>
+                        <label for="quantity-methi">Quantity</label>
+                        <select id="quantity-methi" onchange="calculatePrice('methi')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-methi">Total Price: ₹31.78/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/spinch.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Spinch</h4>
+                        <p>hello</p>
+                        <label for="quantity-spinch">Quantity</label>
+                        <select id="quantity-spinch" onchange="calculatePrice('spinch')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                        </select>
+                        <span id="total_price-spinch">Total Price: ₹20.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/spring onion.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Spring onion with Roots</h4>
+                        <p>hello</p>
+                        <label for="quantity-springonion">Quantity</label>
+                        <select id="quantity-springonion" onchange="calculatePrice('springonion')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                        </select>
+                        <span id="total_price-springonion">Total Price: ₹20.00/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/lady finger.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Lady Finger</h4>
+                        <p>hello</p>
+                        <label for="quantity-ladyfinger">Quantity</label>
+                        <select id="quantity-ladyfinger" onchange="calculatePrice('ladyfinger')">
+                            <option value="0.5">500g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-ladyfinger">Total Price: ₹57.63/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/brijal_black.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Black Brinjal</h4>
+                        <p>hello</p>
+                        <label for="quantity-brinjal_black">Quantity</label>
+                        <select id="quantity-brinjal_black" onchange="calculatePrice('brinjal_black')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-brinjal_black">Total Price: ₹38.36/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/brinjal.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Brinjal</h4>
+                        <p>hello</p>
+
+                        <label for="quantity-brinjal">Quantity</label>
+                        <select id="quantity-brinjal" onchange="calculatePrice('brinjal')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-brinjal">Total Price: ₹40.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/cucumber_a.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Cucumber</h4>
+                        <p>hello</p>
+
+                        <label for="quantity-cucumber_a">Quantity</label>
+                        <select id="quantity-cucumber_a" onchange="calculatePrice('cucumber_a')">
+                            <option value="1">1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-cucumber_a">Total Price: ₹10/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/culiflower_A.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Broccoli</h4>
+                        <p>hello</p>
+
+                        <label for="quantity-broccoli">Quantity</label>
+                        <select id="quantity-broccoli" onchange="calculatePrice('broccoli')">
+                            <option value="1">1 pc-(approx.250-500g)</option>
+                            
+                        </select>
+                        <span id="total_price-broccoli">Total Price: ₹32.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/green peas.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Green peas</h4>
+                        <p>hello</p>
+                        <label for="quantity-green_peas">Quantity</label>
+                        <select id="quantity-green_peas" onchange="calculatePrice('green_peas')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-green_peas">Total Price: ₹29.5/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/onion.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Onion</h4>
+                        <p>hello</p>
+                        <label for="quantity-onion">Quantity</label>
+                        <select id="quantity-onion" onchange="calculatePrice('onion')">
+                            <option value="0.5">500g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-onion">Total Price: ₹29.59/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="available" id="Available2">
+            <h1>FRUITS</h1>
+            <div class="av_box">
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/apple.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Apple</h4>
+                        <p>hello</p>
+                        <label for="quantity-apple">Quantity</label>
+                        <select id="quantity-apple" onchange="calculatePrice('apple')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-apple">Total Price: ₹145.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/grapes.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Grapes</h4>
+                        <p>hello</p>
+                        <label for="quantity-grapes">Quantity</label>
+                        <select id="quantity-grapes" onchange="calculatePrice('grapes')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-grapes">Total Price: ₹189.48/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/mango.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Mango Alphonso,Ratnagiri</h4>
+                        <p>hello</p>
+                        <label for="quantity-mango">Quantity</label>
+                        <select id="quantity-mango" onchange="calculatePrice('mango')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-mango">Total Price: ₹500.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/pineapple.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Pineapple</h4>
+                        <p>hello</p>
+                        <label for="quantity-pineapple">Quantity</label>
+                        <select id="quantity-pineapple" onchange="calculatePrice('pineapple')">
+                        
+                            <option value="1" selected>1 pc-800 g-1000 g</option>
+                    
+                        </select>
+                        <span id="total_price-pineapple">Total Price: ₹80.16/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/banana.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Banana</h4>
+                        <p>hello</p>
+                        <label for="quantity-banana">Quantity</label>
+                        <select id="quantity-banana" onchange="calculatePrice('banana')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-banana">Total Price: ₹80.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/orange.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Orange</h4>
+                        <p>hello</p>
+                        <label for="quantity-orange">Quantity</label>
+                        <select id="quantity-orange" onchange="calculatePrice('orange')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-orange">Total Price: ₹61.5/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/watermelon.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Watermelon</h4>
+                        <p>hello</p>
+                        <label for="quantity-watermelon">Quantity</label>
+                        <select id="quantity-watermelon" onchange="calculatePrice('watermelon')">
+                            
+                            <option value="1" selected>1 pc-approx. 1.7 -2.5 kg</option>
+                            
+                        </select>
+                        <span id="total_price-watermelon">Total Price: ₹46.00/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/pomogranate.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Pomogranate</h4>
+                        <p>hello</p>
+                        <label for="quantity-pomogranate">Quantity</label>
+                        <select id="quantity-pomogranate" onchange="calculatePrice('pomogranate')">
+                            <option value="1" selected>1 kg (5-6 pcs per kg)</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-pomogranate">Total Price: ₹397.81/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/papaya.jpeg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h5>Papaya</h5>
+                        <p>hello</p>
+                        <label for="quantity-papaya">Quantity</label>
+                        <select id="quantity-papaya" onchange="calculatePrice('papaya')">
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-papaya">Total Price: ₹65.75/-</span>
+                        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="Aboutd" class="section-p1" >
+            <h1>ABOUT US</h1>
+        </section>
+
+        <section id="About" class="section-p1">
+            <img src="images/aboutus.webp" alt="">
+            
+            <div >
+                <h2>Who We Are?</h2>
+                <p>We are a duo of enthusiastic and forward-thinking students committed to revolutionizing the way people access fresh produce. Our online fruits and vegetables delivery platform is the product of our collaborative effort to blend technology with convenience, ensuring fresh, high-quality produce is always within reach. With one of us focusing on the technical development and the other on user experience, we combined our skills to create a platform that is both efficient and user-friendly. This project reflects our shared passion for innovation, sustainability, and making everyday tasks easier, promoting healthier living for our community.</p>
+            </div>
+
+        </section>
+
+        <section id="Contact" class="section-p1" >
+            <h1>CONTACT</h1>
+        </section>
+
+        <section id="form-details" >
+            <center>
+            <form action="">
+                <h5>LEAVE A MESSAGE</h5>
+                <h2> We love to hear from you</h2>
+                <input type="text" name="name" placeholder="Your Name"/>
+                <input type="email" name="" placeholder="E-mail"/>
+                <input type="text" name="" placeholder="Subject"/>
+                <textarea name="" id="" cols="50" rows="50"  placeholder="Your Message"></textarea>
+                <button type="submit" id="btn">Submit</button>
+            </form>
+        </center>
+        </section>
+
+       
+
+        <footer>
+            <div class="footer_main">
+                <div class="footer_tag">
+                    <h2>Location</h2>
+                    <p>Sangli</p>
+                </div>
+                <div class="footer_tag">
+                    <h2>Quick Link</h2>
+                    <p>Home</p>
+                    <p>About</p>
+                    <p>Available</p>
+                    <p>Order</p>
+                    <p>Contact</p>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Contact</h2>
+                    <P>01----------------</P>
+                    <P>02----------------</P>
+                    <P>sakshipawar112004@gmail.com</P>
+                    <P>sudiphajare@gmail.com</P>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Our Services</h2>
+                    <p>24 hour payment</p>
+                    <p>Easy Payments</p>
+                    <p>Fast Delivery</p>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Follows</h2>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-linkedin"></i>
+                </div>
+            </div>
+        </footer>
+    </body>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js" />
+
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LetsShop</title>
+        <link rel="stylesheet" <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <link rel="stylesheet" type="text/css" href="firstpg.css">
+        <script src="script.js"></script>
+    </head>
+
+    <body>
+        <header class="header">
+            <a href="#" class="logo"><i class="fa fa-shopping-basket"></i> Mandai</a>
+            <nav class="nav">
+                <a href="#home"> Home </a>
+                <a href="#features"> Features </a>
+                <div class="dropdown">
+                    <a href="#products" class="dropbtn"> Products <i class="fa fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#Available">Vegetables</a>
+                        <a href="#Available2">Fruits</a>
+                    </div>
+                </div>
+                <a href="#Categories"> Categories </a>
+                <a href="#Review"> Review </a>
+                <a href="#blogs"> Blogs </a>
+            </nav>
+
+            <form class="sea_form">
+                <input type="search" class="search-btn" name="" placeholder="Search here" />
+                <label for="search-btn" class="fa fa-search"></label>
+            </form>
+
+            <div class="r_icons">
+                <div class="fa fa-bars" id="menu_btn"></div>
+                <!--<div class="fa fa-search" id="sea_btn"></div>-->
+                <div class="far fa-heart" id="wishlist"></div>
+                <div class="fa fa-shopping-cart" id="cart_btn"></div>
+                <div class="fa fa-user" id="user_btn"></div>
+            </div>
+        </header>
+
+        <section id="prodetails" class="section-p1">
+          <div class="single-pro-image">
+            <img src="images/cabbage3.jpg" alt="" width="100%" id="MainImg">
+            <div class="small-img-group">
+              <div class="small-img-col">
+                <img src="images/cabbage2.jpg" width="100%" alt="" class="small-img">
+              </div>
+              <div class="small-img-col">
+                <img src="images/cabbage4.jpg" width="100%" alt="" class="small-img">
+              </div>
+              <div class="small-img-col">
+                <img src="images/cabbage5.jpg" width="100%" alt="" class="small-img">
+              </div>
+            </div>
+          </div>
+          <div class="single-pro-details">
+            <h6>Home / Cabbage</h6>
+            <h2>Fresh! Cabbage</h2>
+            <h4>About the Product</h4>
+            <p>
+              Cabbage, known as "Patta Gobi" in Hindi, is a versatile vegetable integral to indian cuisine. It is used in a variety of dishes across different regions, showcasing its adaptability and popularity. in North India, cabbage is often shredded and cooked with spices to make "Patta Gobi ki sabzi", a flavourful side dish serverd with roti or rice. 
+            </p>
+            <h4>Benefits</h4>
+            <p>
+                The inexpensiveness and health benefits of cabbage earned it its nickname "drug of the poor" during the middle Ages. Cabbage improves digestion, helps in weight loss,reduces inflammation and heals ulcer.
+            </p>
+            <button id="back" class="av_btn" onclick="window.location.href='FirstPage.html';">Back</button>
+            <button id="normal" class="av_btn">Add to Cart</button>
+          </div>
+        </section>
+
+        <div class="available" id="Available">
+            <h1>Similar Products </h1>
+            <div class="av_box">
+        
+                <!-- Carrot -->
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/carrot.jpg" alt="Carrot">
+                    </div>
+                    <div class="av_info">
+                        <h4>Carrot - Red</h4>
+                        <p>Fresh red carrots</p>
+                        <label for="quantity-carrot">Quantity</label>
+                        <select id="quantity-carrot" onchange="calculatePrice('carrot')">
+                            <option value="1">1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-carrot">Total Price: ₹19.70</span>
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+        
+                <!-- Cauliflower -->
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/cauliflower.jpg" alt="Cauliflower">
+                    </div>
+                    <div class="av_info">
+                        <h4>Cauliflower</h4>
+                        <p>Fresh cauliflower</p>
+                        <label for="quantity-cauliflower">Quantity</label>
+                        <select id="quantity-cauliflower" onchange="calculatePrice('cauliflower')">
+                            <option value="1">1 pc-(approx.400-600 g)</option>
+                        
+                        </select>
+                        <span id="total_price-cauliflower">Total Price: ₹36.17</span><br>
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+        
+        
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/garlic.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Garlic</h4>
+                        <p>hello</p>
+                        <label for="quantity-garlic">Quantity</label>
+                        <select id="quantity-garlic" onchange="calculatePrice('garlic')">
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+                            <option value="2">2 kg</option>
+                            <option value="3">3 kg</option>
+                        </select>
+                        <span id="total_price-garlic">Total Price: ₹380.00/-</span>
+        
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+
+                <div class="av_card">
+                    <div class="av_image">
+                        <img src="images/coriander.jpg" alt="">
+                    </div>
+                    <div class="av_info">
+                        <h4>Coriander leaves</h4>
+                        <p>hello</p>
+                        <label for="quantity-coriander">Quantity</label>
+                        <select id="quantity-coriander" onchange="calculatePrice('coriander')">
+                            <option value="0.1">100 g</option>
+                            <option value="0.2">200 g</option>
+                            <option value="0.5">500 g</option>
+                            <option value="1" selected>1 kg</option>
+    
+                        </select>
+                        <span id="total_price-coriander">Total Price: ₹35.08/-</span>
+                    
+                        <a href="#" class="av_btn">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <footer>
+            <div class="footer_main">
+                <div class="footer_tag">
+                    <h2>Location</h2>
+                    <p>Sangli</p>
+                </div>
+                <div class="footer_tag">
+                    <h2>Quick Link</h2>
+                    <p>Home</p>
+                    <p>About</p>
+                    <p>Available</p>
+                    <p>Order</p>
+                    <p>Contact</p>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Contact</h2>
+                    <P>01----------------</P>
+                    <P>02----------------</P>
+                    <P>sakshipawar112004@gmail.com</P>
+                    <P>sudiphajare@gmail.com</P>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Our Services</h2>
+                    <p>24 hour payment</p>
+                    <p>Easy Payments</p>
+                    <p>Fast Delivery</p>
+                </div>
+
+                <div class="footer_tag">
+                    <h2>Follows</h2>
+                    <i class="fa=brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            var MainImg = document.getElementById("MainImg");
+            var smallImg = document.getElementsByClassName("small-img");
+            smallImg[0].onclick = function(){
+                MainImg.src = smallImg[0].src;
+            } 
+            smallImg[1].onclick = function(){
+                MainImg.src = smallImg[1].src;
+            } 
+            smallImg[2].onclick = function(){
+                MainImg.src = smallImg[2].src;
+            }       
+            </script>
+    </body>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js" />
+
+</html>
